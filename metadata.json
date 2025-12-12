@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 自驾助手",
+  "description": "A high-precision dashboard for self-driving enthusiasts displaying altitude, pressure, compass, and real-time weather using Gemini Grounding.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
